@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portofolio —Muhammad Ryan Nur Laily</title>
+  <meta name="description" content="Portofolio web minimalis — galeri proyek, pengalaman kerja, keterampilan teknis, dan kontak." />
+  <meta property="og:title" content="Portofolio — Nama Anda" />
+  <meta property="og:description" content="Portofolio web minimalis — galeri proyek, pengalaman kerja, keterampilan teknis, dan kontak." />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Page Loader -->
+  <div class="page-loader" id="pageLoader">
+    <div class="loader-dot"></div>
+    <div class="loader-dot"></div>
+    <div class="loader-dot"></div>
+  </div>
+
+  <!-- Cursor Glow (Desktop only) -->
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <!-- ═══════════════ NAVIGATION ═══════════════ -->
+  <nav class="nav" id="mainNav">
+    <div class="container nav__inner">
+      <a href="#hero" class="nav__logo" id="navLogo"></a>
+
+      <div class="nav__toggle" id="navToggle" aria-label="Toggle Menu">
+        <span></span><span></span><span></span>
+      </div>
+
+      <div class="nav__links" id="navLinks">
+        <a href="#tentang" class="nav__link">Tentang</a>
+        <a href="#pengalaman" class="nav__link">Pengalaman</a>
+        <a href="#pendidikan" class="nav__link">Pendidikan</a>
+        <a href="#proyek" class="nav__link">Proyek</a>
+        <a href="#keterampilan" class="nav__link">Keahlian</a>
+        <a href="#sertifikasi" class="nav__link">Sertifikasi</a>
+        <a href="#kontak" class="nav__link">Kontak</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ═══════════════ HERO ═══════════════ -->
+  <section class="hero section" id="hero">
+    <div class="container hero__grid">
+      <div class="hero__content">
+        <div class="hero__badge reveal" id="heroStatus">
+          <span class="hero__badge-dot"></span>
+          <span>Tersedia untuk Kolaborasi</span>
+        </div>
+        <div class="hero__greeting reveal">Halo, saya</div>
+        <h1 class="hero__name reveal reveal-delay-1" id="heroName"></h1>
+        <p class="hero__title reveal reveal-delay-2" id="heroTitle"></p>
+        <div class="hero__actions reveal reveal-delay-3">
+          <a href="#proyek" class="btn btn--primary">
+            Lihat Proyek
+            <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+          <a href="#kontak" class="btn btn--outline">Hubungi Saya</a>
+        </div>
+      </div>
+
+      <aside class="hero__card reveal reveal-delay-2" id="heroCard" aria-label="Ringkasan Profil">
+        <!-- Akan diisi oleh JS -->
+      </aside>
+    </div>
+    <div class="hero__decoration" aria-hidden="true"></div>
+  </section>
+
+  <!-- ═══════════════ TENTANG ═══════════════ -->
+  <section class="section" id="tentang">
+    <div class="container">
+      <div class="section-label reveal">Tentang Saya</div>
+      <h2 class="reveal reveal-delay-1" style="margin-bottom:var(--sp-lg)">Profil &amp; Fokus Keahlian</h2>
+      <div class="about__grid">
+        <div class="about__left reveal reveal-delay-1">
+          <div class="about__text" id="aboutText"></div>
+          <div class="about__highlights" id="aboutHighlights">
+            <!-- Akan diisi oleh JS -->
+          </div>
+        </div>
+        <div class="about__right reveal reveal-delay-2">
+          <div class="about__stats" id="aboutStats">
+            <!-- Akan diisi oleh JS -->
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ PENGALAMAN ═══════════════ -->
+  <section class="section" id="pengalaman">
+    <div class="container">
+      <div class="section-label reveal">Pengalaman Kerja</div>
+      <div class="section-header reveal reveal-delay-1">
+        <h2>Perjalanan Profesional</h2>
+        <p class="section-desc">Pengalaman praktis dalam strategi digital marketing, optimasi SEO, dan kolaborasi tim.</p>
+      </div>
+      <div class="timeline reveal reveal-delay-2" id="experienceTimeline">
+        <!-- Akan diisi oleh JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ PENDIDIKAN ═══════════════ -->
+  <section class="section" id="pendidikan">
+    <div class="container">
+      <div class="section-label reveal">Pendidikan</div>
+      <div class="section-header reveal reveal-delay-1">
+        <h2>Latar Belakang Akademik</h2>
+        <p class="section-desc">Fondasi akademik di bidang teknologi informasi, rekayasa perangkat lunak, dan data mining.</p>
+      </div>
+      <div id="educationCards" class="reveal reveal-delay-2">
+        <!-- Akan diisi oleh JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ PROYEK ═══════════════ -->
+  <section class="section" id="proyek">
+    <div class="container">
+      <div class="section-label reveal">Proyek</div>
+      <div class="section-header reveal reveal-delay-1">
+        <h2>Galeri Proyek Pilihan</h2>
+        <p class="section-desc">Beberapa karya pengembangan aplikasi web, mobile, integrasi machine learning, dan produksi visual.</p>
+      </div>
+      <div class="projects__grid" id="projectsGrid">
+        <!-- Akan diisi oleh JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ KEAHLIAN ═══════════════ -->
+  <section class="section" id="keterampilan">
+    <div class="container">
+      <div class="section-label reveal">Keterampilan Teknis</div>
+      <div class="section-header reveal reveal-delay-1">
+        <h2>Technical Skills</h2>
+        <p class="section-desc">Bahasa pemrograman, framework, basis data, dan tools yang saya gunakan dalam membangun produk digital.</p>
+      </div>
+      <div class="skills__grid reveal reveal-delay-2" id="skillsGrid">
+        <!-- Akan diisi oleh JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ SERTIFIKASI ═══════════════ -->
+  <section class="section" id="sertifikasi">
+    <div class="container">
+      <div class="section-label reveal">Sertifikasi & Pelatihan</div>
+      <div class="section-header reveal reveal-delay-1">
+        <h2>Lisensi Profesional</h2>
+        <p class="section-desc">Pengakuan kompetensi resmi yang mendukung kualitas pengembangan perangkat lunak.</p>
+      </div>
+      <div class="certs__list reveal reveal-delay-2" id="certsList">
+        <!-- Akan diisi oleh JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ KONTAK ═══════════════ -->
+  <section class="section" id="kontak">
+    <div class="container">
+      <div class="section-label reveal">Kontak</div>
+      <div class="contact__grid">
+        <div class="contact__info reveal reveal-delay-1">
+          <h2>Mari Berkolaborasi</h2>
+          <p>Tertarik untuk bekerja sama atau sekadar berdiskusi? Jangan ragu untuk menghubungi saya melalui kanal di bawah ini.</p>
+          <div class="contact__channels" id="contactChannels">
+            <!-- Akan diisi oleh JS -->
+          </div>
+        </div>
+        <div class="contact__form reveal reveal-delay-2">
+          <h3>Kirim Pesan</h3>
+          <form id="contactForm" onsubmit="handleContactForm(event)">
+            <div class="form-group">
+              <label for="formName">Nama</label>
+              <input type="text" id="formName" placeholder="Nama Anda" required />
+            </div>
+            <div class="form-group">
+              <label for="formEmail">Email</label>
+              <input type="email" id="formEmail" placeholder="email@anda.com" required />
+            </div>
+            <div class="form-group">
+              <label for="formMessage">Pesan</label>
+              <textarea id="formMessage" placeholder="Tulis pesan Anda di sini..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary" style="width:100%;justify-content:center">
+              Kirim Pesan
+              <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13"/><path d="M22 2L15 22 11 13 2 9l20-7z"/></svg>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ FOOTER ═══════════════ -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__copy" id="footerCopy"></div>
+      <div class="footer__socials" id="footerSocials">
+        <!-- Akan diisi oleh JS -->
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" id="backToTop" aria-label="Kembali ke atas">↑</button>
+
+  <!-- Data & Scripts -->
+  <script src="data/profile.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
